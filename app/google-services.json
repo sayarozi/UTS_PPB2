@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "653966040395",
+    "firebase_url": "https://crudfirebase-db804-default-rtdb.firebaseio.com",
+    "project_id": "crudfirebase-db804",
+    "storage_bucket": "crudfirebase-db804.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653966040395:android:a04dc544859b1ed91d9cce",
+        "android_client_info": {
+          "package_name": "com.example.crudfirebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "653966040395-gu4k3o3p7c90468bhb590j84kj6mf8kg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.crudfirebase",
+            "certificate_hash": "b0712f6f58246096fb74b7707d3d030113d117c8"
+          }
+        },
+        {
+          "client_id": "653966040395-ecnl6jb73fpsb1vo0slbl7gjgfp4uuf6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCknveJvia4EqG12XOWmawqHZMYXsrKqXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "653966040395-ecnl6jb73fpsb1vo0slbl7gjgfp4uuf6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
